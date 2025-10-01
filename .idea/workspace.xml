@@ -4,54 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a21d702f-8f5f-4157-8c46-3acd7922f133" name="Changes" comment="updated and added all files">
-      <change afterPath="$PROJECT_DIR$/.idea/aws.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.agent.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.ask.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.ask2agent.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.edit.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/git_toolbox_prj.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/deployment_folder/aws/eureka-universal-final.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/eureka/target/classes/com/rizvi/decode/EurekaServerApplication.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/food-delivery-app/.dockerignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/food-delivery-app/.editorconfig" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/food-delivery-app/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/assets/.gitkeep" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/FoodCatalogueMicroserviceApplication.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/config/CorsConfig$1.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/config/CorsConfig.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/dto/FoodCataloguePage.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/dto/FoodItemDTO.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/dto/Restaurant.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/entity/FoodItem.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/mapper/FoodItemMapper.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/mapper/FoodItemMapperImpl.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/repo/FoodItemRepo.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/service/FoodCatalogueService.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/generated-sources/annotations/com/rizvi/decode/foodcatalogue/mapper/FoodItemMapperImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/restaurantlisting/mvnw" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/RestaurantListingServiceApplication.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/config/CorsConfig$1.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/config/CorsConfig.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/controller/RestaurantController.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/dto/RestaurantDTO.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/entity/Restaurant.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/mapper/RestaurantMapper.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/mapper/RestaurantMapperImpl.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/repo/RestaurantRepo.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/service/RestaurantService.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/generated-sources/annotations/com/rizvi/decode/restaurantlisting/mapper/RestaurantMapperImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/test-classes/com/rizvi/decode/restaurantlisting/RestaurantListingServiceApplicationTests.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/userservice/.gitattributes" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/userservice/.gitignore" afterDir="false" />
-    </list>
+    <list default="true" id="a21d702f-8f5f-4157-8c46-3acd7922f133" name="Changes" comment="updated and added all files" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />

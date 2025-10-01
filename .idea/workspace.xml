@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a21d702f-8f5f-4157-8c46-3acd7922f133" name="Changes" comment="updated and added all files" />
+    <list default="true" id="a21d702f-8f5f-4157-8c46-3acd7922f133" name="Changes" comment="updated and added all files">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -26,7 +28,7 @@
 }</component>
   <component name="GithubPullRequestsUISettings"><![CDATA[{
   "selectedUrlAndAccountId": {
-    "url": "git@github.com:developerincharge/RestaurantWebApplication.git",
+    "url": "https://github.com/developerincharge/RestaurantWebApplication.git",
     "accountId": "b95f7757-3be9-4f53-bbef-0e3bb53c1497"
   }
 }]]></component>

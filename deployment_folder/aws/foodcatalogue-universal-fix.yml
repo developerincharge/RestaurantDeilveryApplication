@@ -1,0 +1,94 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: foodcatalogueapp
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: foodcatalogueapp
+  template:
+    metadata:
+      labels:
+        app: foodcatalogueapp
+    spec:
+      containers:
+        - name: foodcatalogueapp
+          image: syedr786/food-catalogue-service:latest
+          imagePullPolicy: IfNotPresent
+          # Universal JAR finder and runner
+          command:
+            - "/bin/sh"
+          args:
+            - "-c"
+            - |
+              echo "Searching for JAR files..."
+              find / -name "*.jar" -type f 2>/dev/null | while read jar; do
+                echo "Found JAR: $jar"
+              done
+              
+              # Try to find the JAR file
+              JAR_FILE=$(find / -name "*food*.jar" -type f 2>/dev/null | head -1)
+              if [ -z "$JAR_FILE" ]; then
+                JAR_FILE=$(find / -name "*.jar" -type f 2>/dev/null | head -1)
+              fi
+              
+              if [ -n "$JAR_FILE" ]; then
+                echo "Starting application with: $JAR_FILE"
+                java -jar "$JAR_FILE"
+              else
+                echo "ERROR: No JAR file found!"
+                echo "Contents of /app:"
+                ls -la /app/ 2>/dev/null || echo "/app not found"
+                echo "Contents of /:"
+                ls -la / | grep -E "(app|jar|workspace|target)"
+                exit 1
+              fi
+          ports:
+            - containerPort: 9092
+          env:
+            - name: SPRING_DATASOURCE_USERNAME
+              valueFrom:
+                secretKeyRef:
+                  name: secret
+                  key: mysql-username
+            - name: SPRING_DATASOURCE_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: secret
+                  key: mysql-password
+            - name: SPRING_DATASOURCE_URL
+              valueFrom:
+                configMapKeyRef:
+                  name: configmap
+                  key: foodcataloguedb_url
+            - name: EUREKA_CLIENT_SERVICEURL_DEFAULTZONE
+              value: "http://eureka-0.eureka-service:8761/eureka/"
+            - name: SERVER_PORT
+              value: "9092"
+            - name: SPRING_PROFILES_ACTIVE
+              value: "dev"
+          resources:
+            requests:
+              memory: "512Mi"
+              cpu: "250m"
+            limits:
+              memory: "1Gi"
+              cpu: "500m"
+          readinessProbe:
+            httpGet:
+              path: /actuator/health
+              port: 9092
+            initialDelaySeconds: 60
+            periodSeconds: 30
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: foodcatalogue-service
+spec:
+  ports:
+    - port: 9092
+      targetPort: 9092
+  selector:
+    app: foodcatalogueapp

@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a21d702f-8f5f-4157-8c46-3acd7922f133" name="Changes" comment="updated four application.yml files">
+      <change afterPath="$PROJECT_DIR$/.idea/aws.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.agent.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.ask.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.ask2agent.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/copilot.data.migration.edit.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/git_toolbox_prj.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/my-terraform-project1.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment_folder/aws/configmap-fixed.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment_folder/aws/eureka-universal-final.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment_folder/aws/foodcatalogue-universal-fix.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment_folder/aws/order-universal-fix.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment_folder/aws/restaurant-universal-fix.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment_folder/aws/secret.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/deployment_folder/aws/user-universal-fix.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka/src/main/java/com/rizvi/decode/EurekaServerApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka/src/test/java/com/rizvi/decode/EurekaServerApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka/target/classes/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka/target/classes/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka/target/classes/com/rizvi/decode/EurekaServerApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/.dockerignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/.editorconfig" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/.vscode/extensions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/.vscode/launch.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/.vscode/tasks.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/angular.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/server.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/Shared/models/FoodCataloguePage.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/Shared/models/FoodItem.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/Shared/models/Restaurant.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/app.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/app.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/app.component.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/app.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/app.config.server.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/app.config.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/app.module.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/app.routes.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/constants/url.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/food-catalogue/components/food-catalogue.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/food-catalogue/components/food-catalogue.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/food-catalogue/components/food-catalogue.component.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/food-catalogue/components/food-catalogue.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/food-catalogue/food-catalogue-routing.module.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/food-catalogue/food-catalogue.module.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/food-catalogue/service/fooditem.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/food-catalogue/service/fooditem.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/header/components/header.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/header/components/header.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/header/components/header.component.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/header/components/header.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/header/header-routing.module.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/header/header.module.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/order-summary/components/order-summary.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/order-summary/components/order-summary.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/order-summary/components/order-summary.component.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/order-summary/components/order-summary.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/order-summary/model/OrderDTO.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/order-summary/order-summary-routing.module.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/order-summary/order-summary.module.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/order-summary/service/order.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/order-summary/service/order.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/restaurant-listing/components/restaurant-listing.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/restaurant-listing/components/restaurant-listing.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/restaurant-listing/components/restaurant-listing.component.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/restaurant-listing/components/restaurant-listing.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/restaurant-listing/restaurant-listing-routing.module.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/restaurant-listing/restaurant-listing.module.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/restaurant-listing/service/restaurant.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/app/restaurant-listing/service/restaurant.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/assets/.gitkeep" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/assets/avatar-pics/avatar.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/assets/restaurant-pics/1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/assets/restaurant-pics/2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/assets/restaurant-pics/3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/assets/restaurant-pics/4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/assets/restaurant-pics/5.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/assets/restaurant-pics/6.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/assets/restaurant-pics/7.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/assets/restaurant-pics/8.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/favicon.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/main.server.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/main.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/src/styles.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/tsconfig.app.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/tsconfig.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/food-delivery-app/tsconfig.spec.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/src/main/java/com/rizvi/decode/foodcatalogue/FoodCatalogueMicroserviceApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/src/main/java/com/rizvi/decode/foodcatalogue/config/CorsConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/src/main/java/com/rizvi/decode/foodcatalogue/controller/FoodCatalogueController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/src/main/java/com/rizvi/decode/foodcatalogue/dto/FoodCataloguePage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/src/main/java/com/rizvi/decode/foodcatalogue/dto/FoodItemDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/src/main/java/com/rizvi/decode/foodcatalogue/dto/Restaurant.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/src/main/java/com/rizvi/decode/foodcatalogue/entity/FoodItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/src/main/java/com/rizvi/decode/foodcatalogue/mapper/FoodItemMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/src/main/java/com/rizvi/decode/foodcatalogue/repo/FoodItemRepo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/src/main/java/com/rizvi/decode/foodcatalogue/service/FoodCatalogueService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/src/main/resources/application-dev.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/src/main/resources/application-local.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/src/test/java/com/rizvi/decode/foodcatalogue/FoodCatalogueMicroserviceApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/application-dev.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/application-local.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/FoodCatalogueMicroserviceApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/config/CorsConfig$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/config/CorsConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/controller/FoodCatalogueController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/dto/FoodCataloguePage.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/dto/FoodItemDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/dto/Restaurant.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/entity/FoodItem.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/mapper/FoodItemMapper.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/mapper/FoodItemMapperImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/repo/FoodItemRepo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/classes/com/rizvi/decode/foodcatalogue/service/FoodCatalogueService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/foodcatalogue/target/generated-sources/annotations/com/rizvi/decode/foodcatalogue/mapper/FoodItemMapperImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/main/java/com/rizvi/orderservice/OrderServiceApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/main/java/com/rizvi/orderservice/config/WebConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/main/java/com/rizvi/orderservice/controller/OrderController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/main/java/com/rizvi/orderservice/dto/FoodItemsDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/main/java/com/rizvi/orderservice/dto/OrderDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/main/java/com/rizvi/orderservice/dto/OrderDTOFromFE.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/main/java/com/rizvi/orderservice/dto/Restaurant.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/main/java/com/rizvi/orderservice/dto/UserDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/main/java/com/rizvi/orderservice/entity/Order.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/main/java/com/rizvi/orderservice/entity/Sequence.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/main/java/com/rizvi/orderservice/exception/GlobalExceptionHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/main/java/com/rizvi/orderservice/mapper/OrderMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/main/java/com/rizvi/orderservice/repo/OrderRepo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/main/java/com/rizvi/orderservice/service/OrderService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/main/java/com/rizvi/orderservice/service/SequenceGenerator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/main/resources/application-dev.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/main/resources/application-local.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/order-service/src/test/java/com/rizvi/orderservice/OrderServiceApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/src/main/java/com/rizvi/decode/restaurantlisting/RestaurantListingServiceApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/src/main/java/com/rizvi/decode/restaurantlisting/config/CorsConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/src/main/java/com/rizvi/decode/restaurantlisting/controller/RestaurantController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/src/main/java/com/rizvi/decode/restaurantlisting/dto/RestaurantDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/src/main/java/com/rizvi/decode/restaurantlisting/entity/Restaurant.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/src/main/java/com/rizvi/decode/restaurantlisting/mapper/RestaurantMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/src/main/java/com/rizvi/decode/restaurantlisting/repo/RestaurantRepo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/src/main/java/com/rizvi/decode/restaurantlisting/service/RestaurantService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/src/main/resources/application-dev.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/src/main/resources/application-local.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/src/test/java/com/rizvi/decode/restaurantlisting/RestaurantListingServiceApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/application-dev.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/application-local.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/RestaurantListingServiceApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/config/CorsConfig$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/config/CorsConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/controller/RestaurantController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/dto/RestaurantDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/entity/Restaurant.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/mapper/RestaurantMapper.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/mapper/RestaurantMapperImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/repo/RestaurantRepo.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/classes/com/rizvi/decode/restaurantlisting/service/RestaurantService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/generated-sources/annotations/com/rizvi/decode/restaurantlisting/mapper/RestaurantMapperImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/restaurantlisting/target/test-classes/com/rizvi/decode/restaurantlisting/RestaurantListingServiceApplicationTests.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/userservice/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/userservice/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/userservice/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/userservice/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/userservice/src/main/java/com/rizvi/decode/userservice/UseServiceApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/userservice/src/main/java/com/rizvi/decode/userservice/UserRepo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/userservice/src/main/java/com/rizvi/decode/userservice/controller/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/userservice/src/main/java/com/rizvi/decode/userservice/dto/UserDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/userservice/src/main/java/com/rizvi/decode/userservice/entity/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/userservice/src/main/java/com/rizvi/decode/userservice/mapper/UserMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/userservice/src/main/java/com/rizvi/decode/userservice/repo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/userservice/src/main/java/com/rizvi/decode/userservice/service/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/userservice/src/main/resources/application-dev.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/userservice/src/main/resources/application-local.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/userservice/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/userservice/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/userservice/src/test/java/com/rizvi/decode/userservice/UseServiceApplicationTests.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;developerincharge&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "git@github.com:developerincharge/RestaurantWebApplication.git",
+    "accountId": "b95f7757-3be9-4f53-bbef-0e3bb53c1497"
+  }
+}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="33RsEIhbPYi0I7OL2OZigGMA4zF" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.EurekaServerApplication.executor": "Run",
+    "Application.FoodCatalogueMicroserviceApplication.executor": "Run",
+    "Application.RestaurantListingServiceApplication.executor": "Run",
+    "Application.UseServiceApplication.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.UseServiceApplication">
+    <configuration name="EurekaServerApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.rizvi.decode.EurekaServerApplication" />
+      <module name="eureka" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.rizvi.decode.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FoodCatalogueMicroserviceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.rizvi.decode.foodcatalogue.FoodCatalogueMicroserviceApplication" />
+      <module name="foodcatalogue" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.rizvi.decode.foodcatalogue.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RestaurantListingServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.rizvi.decode.restaurantlisting.RestaurantListingServiceApplication" />
+      <module name="restaurantlisting" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.rizvi.decode.restaurantlisting.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UseServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.rizvi.decode.userservice.UseServiceApplication" />
+      <module name="Userservice" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.rizvi.decode.userservice.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.UseServiceApplication" />
+        <item itemvalue="Application.RestaurantListingServiceApplication" />
+        <item itemvalue="Application.FoodCatalogueMicroserviceApplication" />
+        <item itemvalue="Application.EurekaServerApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a21d702f-8f5f-4157-8c46-3acd7922f133" name="Changes" comment="" />
+      <created>1759291106647</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1759291106647</updated>
+    </task>
+    <task id="LOCAL-00001" summary="updated three application.yml files">
+      <option name="closed" value="true" />
+      <created>1759298148933</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1759298148933</updated>
+    </task>
+    <task id="LOCAL-00002" summary="updated four application.yml files">
+      <option name="closed" value="true" />
+      <created>1759299037292</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1759299037292</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="updated three application.yml files" />
+    <MESSAGE value="updated four application.yml files" />
+    <option name="LAST_COMMIT_MESSAGE" value="updated four application.yml files" />
+  </component>
+</project>
